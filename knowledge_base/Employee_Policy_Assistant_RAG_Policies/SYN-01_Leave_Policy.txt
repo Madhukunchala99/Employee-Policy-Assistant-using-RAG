@@ -1,0 +1,40 @@
+SYN-01: EMPLOYEE LEAVE POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Define employee leave entitlements, application procedures and approvals.
+Scope: All full-time employees.
+
+LEAVE ENTITLEMENTS
+1. Employees receive 12 casual leave days per calendar year.
+2. Employees receive 10 sick leave days per calendar year.
+3. Employees receive 18 earned leave days per calendar year.
+4. Leave entitlements are calculated annually from January to December.
+5. New employees receive leave on a prorated basis.
+6. Casual leave cannot be carried forward to the next calendar year.
+7. A maximum of 10 unused earned leave days may be carried forward.
+8. Earned leave exceeding the permitted carry-forward limit will expire unless an approved exception applies.
+
+APPLICATION PROCEDURES
+9. Planned leave must be requested at least 3 working days in advance.
+10. Leave requests must be submitted through the official HR portal.
+11. Employees must specify the leave category and requested dates.
+12. Reporting managers are responsible for reviewing leave requests.
+13. Leave exceeding 3 consecutive working days requires HR approval.
+14. Employees must obtain approval before proceeding on planned leave.
+15. Employees must inform their manager about unexpected absence before scheduled working hours, wherever possible.
+16. Medical emergencies may be considered for retrospective leave approval.
+17. Medical certificates may be requested for sick leave exceeding 3 consecutive working days.
+18. Employees must update leave requests if the duration changes.
+
+ADDITIONAL CONDITIONS
+19. Leave during critical project delivery periods requires additional manager approval.
+20. Employees cannot claim two different leave categories for the same working day.
+21. Public holidays falling within approved leave are excluded from leave calculations.
+22. Leave requests during an employee's notice period require manager and HR approval.
+23. HR maintains official employee leave balances.
+24. Employees must verify leave balances through the HR portal.
+25. Disputes regarding leave balances must be reported to HR within 5 working days.
+
+Approval Authority: Reporting Manager and HR Department.

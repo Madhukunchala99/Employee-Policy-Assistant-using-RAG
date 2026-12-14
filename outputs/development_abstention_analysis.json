@@ -1,0 +1,8 @@
+{
+    "question_id": "DEV-12",
+    "question": "How many paid parental leave days does Apex Technologies provide?",
+    "reference_answer": "The policy collection does not specify a parental leave entitlement.",
+    "small_without_rag": "I'm sorry, but I don't have any specific information about the number of paid parental leave days provided by Apex Technologies Pvt. Ltd. as this would typically be documented in their employee handbook or HR policies. Without access to such internal documents, I cannot provide an accurate answer to your question. If you need this information, it would be best to contact Apex Technologies directly through their official channels.",
+    "small_with_rag": "The Employee Policy Assistant at Apex Technologies Pvt. Ltd., as outlined in the provided policies, does not specify any paid parental leave days. The policies focus primarily on annual leave entitlements such as casual leave, sick leave, and earned leave, but do not mention anything about paid parental leave. Therefore, based solely on the given policies, it is not possible to determine how many paid parental leave days Apex Technologies provides.",
+    "manual_observation": "Both configurations correctly acknowledged missing policy information."
+}

@@ -1,0 +1,40 @@
+SYN-04: EMPLOYEE ATTENDANCE POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Maintain accurate attendance records and ensure workforce availability.
+Scope: All employees.
+
+WORKING HOURS
+1. Standard office working hours are 9:00 AM to 6:00 PM.
+2. Employees must complete 8 working hours daily.
+3. A standard lunch break of 1 hour is provided.
+4. Employees must follow their assigned shift timings.
+5. Changes to regular working hours require manager approval.
+6. Employees must attend scheduled team meetings.
+7. Employees must inform their manager about unexpected absence.
+
+ATTENDANCE RECORDING
+8. Employees must record attendance through the official attendance system.
+9. Employees working remotely must use the approved online attendance system.
+10. Employees must not record attendance on behalf of another person.
+11. Attendance records are maintained by HR.
+12. Employees must verify attendance records regularly.
+13. Attendance corrections must be requested within 3 working days.
+14. Correction requests must include a valid explanation.
+15. Managers must review attendance correction requests.
+
+LATE ARRIVAL AND ABSENCE
+16. Employees arriving more than 15 minutes late must notify their manager.
+17. Three late arrivals within one month require a discussion with the manager.
+18. Repeated unexplained absence may lead to HR review.
+19. Employees leaving early must obtain manager approval.
+20. Unplanned absence must be reported before scheduled working hours wherever possible.
+21. Medical emergencies may be reviewed as exceptions.
+22. Employees must submit supporting documents when requested for extended absence.
+23. Unapproved absence may be treated as unauthorized absence under company procedures.
+24. System failures must be reported to IT and HR on the same working day.
+25. Attendance disputes must be reported to HR.
+
+Approval Authority: Reporting Manager and HR.

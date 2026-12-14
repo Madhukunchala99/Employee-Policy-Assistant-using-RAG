@@ -1,0 +1,41 @@
+SYN-06: DATA BACKUP POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Prevent data loss and support business continuity.
+Scope: Company servers, databases and critical business applications.
+
+BACKUP REQUIREMENTS
+1. Critical business data must be backed up daily.
+2. Weekly full backups must be performed every Sunday.
+3. Backup copies must be stored in a separate secure location.
+4. Backup storage must use approved access controls.
+5. Backup records must be retained for at least 90 days.
+6. Critical databases must be included in the backup schedule.
+7. Backup processes must be monitored by IT.
+8. Failed backup operations must generate alerts.
+9. Backup failures must be investigated by the IT team.
+10. Backup completion records must be maintained.
+
+RECOVERY PROCEDURES
+11. Employees must raise data recovery requests through the IT service portal.
+12. Recovery requests must identify the affected system and data.
+13. Critical recovery requests receive priority.
+14. The target recovery time for critical systems is 4 hours.
+15. The target recovery point is within 24 hours of data loss.
+16. Restored data must be checked for completeness.
+17. IT must document completed restoration activities.
+18. Unauthorized employees must not restore production data.
+19. Recovery activities must be approved by the system owner.
+20. Data restoration failures must be escalated to the IT Manager.
+
+TESTING AND SECURITY
+21. Backup restoration tests must be conducted quarterly.
+22. Test results must be documented.
+23. Backup files must be protected against unauthorized modification.
+24. Backup access must be limited to authorized IT personnel.
+25. Changes to backup schedules require written IT Manager approval.
+26. Expired backup records must be deleted according to approved retention procedures.
+
+Approval Authority: IT Manager.

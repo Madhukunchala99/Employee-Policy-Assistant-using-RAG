@@ -1,0 +1,286 @@
+[
+    {
+        "chunk_id": 0,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 1,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 2,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 3,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 4,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 5,
+        "source": "SYN-01_Leave_Policy.txt"
+    },
+    {
+        "chunk_id": 6,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 7,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 8,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 9,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 10,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 11,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 12,
+        "source": "SYN-02_Code_of_Conduct.txt"
+    },
+    {
+        "chunk_id": 13,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 14,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 15,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 16,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 17,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 18,
+        "source": "SYN-03_Performance_Management.txt"
+    },
+    {
+        "chunk_id": 19,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 20,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 21,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 22,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 23,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 24,
+        "source": "SYN-04_Attendance_Policy.txt"
+    },
+    {
+        "chunk_id": 25,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 26,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 27,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 28,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 29,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 30,
+        "source": "SYN-05_Password_Information_Classification.txt"
+    },
+    {
+        "chunk_id": 31,
+        "source": "SYN-06_Data_Backup.txt"
+    },
+    {
+        "chunk_id": 32,
+        "source": "SYN-06_Data_Backup.txt"
+    },
+    {
+        "chunk_id": 33,
+        "source": "SYN-06_Data_Backup.txt"
+    },
+    {
+        "chunk_id": 34,
+        "source": "SYN-06_Data_Backup.txt"
+    },
+    {
+        "chunk_id": 35,
+        "source": "SYN-06_Data_Backup.txt"
+    },
+    {
+        "chunk_id": 36,
+        "source": "SYN-07_Software_Installation.txt"
+    },
+    {
+        "chunk_id": 37,
+        "source": "SYN-07_Software_Installation.txt"
+    },
+    {
+        "chunk_id": 38,
+        "source": "SYN-07_Software_Installation.txt"
+    },
+    {
+        "chunk_id": 39,
+        "source": "SYN-07_Software_Installation.txt"
+    },
+    {
+        "chunk_id": 40,
+        "source": "SYN-07_Software_Installation.txt"
+    },
+    {
+        "chunk_id": 41,
+        "source": "SYN-08_Incident_Response.txt"
+    },
+    {
+        "chunk_id": 42,
+        "source": "SYN-08_Incident_Response.txt"
+    },
+    {
+        "chunk_id": 43,
+        "source": "SYN-08_Incident_Response.txt"
+    },
+    {
+        "chunk_id": 44,
+        "source": "SYN-08_Incident_Response.txt"
+    },
+    {
+        "chunk_id": 45,
+        "source": "SYN-08_Incident_Response.txt"
+    },
+    {
+        "chunk_id": 46,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 47,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 48,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 49,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 50,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 51,
+        "source": "SYN-09_Data_Protection.txt"
+    },
+    {
+        "chunk_id": 52,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 53,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 54,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 55,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 56,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 57,
+        "source": "SYN-10_Expense_Reimbursement.txt"
+    },
+    {
+        "chunk_id": 58,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 59,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 60,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 61,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 62,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 63,
+        "source": "SYN-11_Travel_Accommodation.txt"
+    },
+    {
+        "chunk_id": 64,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 65,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 66,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 67,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 68,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 69,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    },
+    {
+        "chunk_id": 70,
+        "source": "SYN-12_Budget_Invoice_Payment.txt"
+    }
+]

@@ -1,0 +1,4 @@
+configuration,responses,mean_semantic_similarity,correct_abstention_rate_percent,average_latency_seconds,average_response_words,citation_presence_percent
+Small LLM without RAG,45,0.647,77.78,3.611,78.02,
+Small LLM with RAG,45,0.5455,97.78,2.548,260.84,100.0
+Large LLM without RAG,45,0.6721,44.44,6.054,63.58,

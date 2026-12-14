@@ -1,0 +1,41 @@
+question_id,expected_sources,retrieved_sources,correct_source_in_top3
+TEST-01,SYN-01,SYN-01_Leave,True
+TEST-02,SYN-01,SYN-01_Leave,True
+TEST-03,SYN-01,SYN-01_Leave,True
+TEST-04,SYN-01,"SYN-01_Leave, SYN-02_Code_of_Conduct",True
+TEST-05,SYN-02,"SYN-02_Code_of_Conduct, SYN-12_Budget_Invoice_Payment",True
+TEST-06,SYN-02,"SYN-01_Leave, SYN-02_Code_of_Conduct",True
+TEST-07,SYN-02,"SYN-02_Code_of_Conduct, SYN-08_Incident_Response",True
+TEST-08,SYN-03,SYN-03_Performance_Management,True
+TEST-09,SYN-03,SYN-03_Performance_Management,True
+TEST-10,SYN-03,SYN-03_Performance_Management,True
+TEST-11,SYN-04,SYN-04_Attendance,True
+TEST-12,SYN-04,"SYN-01_Leave, SYN-04_Attendance",True
+TEST-13,SYN-04,SYN-04_Attendance,True
+TEST-14,SYN-05,SYN-05_Password_Information_Classification,True
+TEST-15,SYN-05,"SYN-05_Password_Information_Classification, SYN-09_Data_Protection",True
+TEST-16,SYN-05,"SYN-05_Password_Information_Classification, SYN-09_Data_Protection",True
+TEST-17,SYN-05,"SYN-05_Password_Information_Classification, SYN-09_Data_Protection",True
+TEST-18,SYN-06,SYN-06_Data_Backup,True
+TEST-19,SYN-06,"SYN-06_Data_Backup, SYN-08_Incident_Response",True
+TEST-20,SYN-06,SYN-06_Data_Backup,True
+TEST-21,SYN-06,SYN-06_Data_Backup,True
+TEST-22,SYN-07,SYN-07_Software_Installation,True
+TEST-23,SYN-07,SYN-07_Software_Installation,True
+TEST-24,SYN-07,SYN-07_Software_Installation,True
+TEST-25,SYN-08,SYN-08_Incident_Response,True
+TEST-26,SYN-08,SYN-08_Incident_Response,True
+TEST-27,SYN-08,"SYN-05_Password_Information_Classification, SYN-08_Incident_Response",True
+TEST-28,SYN-09,"SYN-05_Password_Information_Classification, SYN-09_Data_Protection",True
+TEST-29,SYN-09,SYN-09_Data_Protection,True
+TEST-30,SYN-09,"SYN-05_Password_Information_Classification, SYN-09_Data_Protection",True
+TEST-31,SYN-10,SYN-10_Expense_Reimbursement,True
+TEST-32,SYN-10,SYN-10_Expense_Reimbursement,True
+TEST-33,SYN-10,"SYN-10_Expense_Reimbursement, SYN-11_Travel_Accommodation",True
+TEST-34,SYN-11,SYN-11_Travel_Accommodation,True
+TEST-35,SYN-11,"SYN-10_Expense_Reimbursement, SYN-11_Travel_Accommodation",True
+TEST-36,SYN-11,"SYN-10_Expense_Reimbursement, SYN-11_Travel_Accommodation",True
+TEST-37,SYN-12,"SYN-10_Expense_Reimbursement, SYN-12_Budget_Invoice_Payment",True
+TEST-38,SYN-12,"SYN-10_Expense_Reimbursement, SYN-12_Budget_Invoice_Payment",True
+TEST-39,SYN-05; SYN-07,"SYN-05_Password_Information_Classification, SYN-07_Software_Installation",False
+TEST-45,SYN-08; SYN-09,"SYN-05_Password_Information_Classification, SYN-08_Incident_Response, SYN-09_Data_Protection",False

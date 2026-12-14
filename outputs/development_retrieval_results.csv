@@ -1,0 +1,37 @@
+question_id,question,rank,similarity_score,source,chunk_id,answerability
+DEV-01,How many casual leave days does an employee receive each calendar year?,1,0.7480320930480957,SYN-01_Leave_Policy.txt,1,answerable
+DEV-01,How many casual leave days does an employee receive each calendar year?,2,0.5710335969924927,SYN-01_Leave_Policy.txt,0,answerable
+DEV-01,How many casual leave days does an employee receive each calendar year?,3,0.5493305325508118,SYN-01_Leave_Policy.txt,4,answerable
+DEV-02,How many days of sick leave are provided annually?,1,0.8049561381340027,SYN-01_Leave_Policy.txt,1,answerable
+DEV-02,How many days of sick leave are provided annually?,2,0.5792690515518188,SYN-01_Leave_Policy.txt,3,answerable
+DEV-02,How many days of sick leave are provided annually?,3,0.5056170225143433,SYN-01_Leave_Policy.txt,0,answerable
+DEV-03,How far in advance must planned leave normally be requested?,1,0.6480835676193237,SYN-01_Leave_Policy.txt,3,answerable
+DEV-03,How far in advance must planned leave normally be requested?,2,0.633858323097229,SYN-01_Leave_Policy.txt,2,answerable
+DEV-03,How far in advance must planned leave normally be requested?,3,0.6166398525238037,SYN-01_Leave_Policy.txt,4,answerable
+DEV-04,What approval is needed for leave lasting more than three consecutive working days?,1,0.8079079389572144,SYN-01_Leave_Policy.txt,3,answerable
+DEV-04,What approval is needed for leave lasting more than three consecutive working days?,2,0.6702654957771301,SYN-01_Leave_Policy.txt,4,answerable
+DEV-04,What approval is needed for leave lasting more than three consecutive working days?,3,0.6482389569282532,SYN-01_Leave_Policy.txt,2,answerable
+DEV-05,What is the standard office schedule and how many working hours must employees complete?,1,0.6410104036331177,SYN-04_Attendance_Policy.txt,20,answerable
+DEV-05,What is the standard office schedule and how many working hours must employees complete?,2,0.6192846298217773,SYN-04_Attendance_Policy.txt,19,answerable
+DEV-05,What is the standard office schedule and how many working hours must employees complete?,3,0.4504188597202301,SYN-01_Leave_Policy.txt,4,answerable
+DEV-06,What should an employee do if they suspect their password has been compromised?,1,0.4649530053138733,SYN-05_Password_Information_Classification.txt,26,answerable
+DEV-06,What should an employee do if they suspect their password has been compromised?,2,0.46045225858688354,SYN-08_Incident_Response.txt,42,answerable
+DEV-06,What should an employee do if they suspect their password has been compromised?,3,0.4598427414894104,SYN-05_Password_Information_Classification.txt,27,answerable
+DEV-07,How long are backup records retained?,1,0.5688515901565552,SYN-06_Data_Backup.txt,32,answerable
+DEV-07,How long are backup records retained?,2,0.5068753957748413,SYN-06_Data_Backup.txt,35,answerable
+DEV-07,How long are backup records retained?,3,0.4699108898639679,SYN-06_Data_Backup.txt,34,answerable
+DEV-08,How does an employee request new software to be installed?,1,0.6106995344161987,SYN-07_Software_Installation.txt,38,answerable
+DEV-08,How does an employee request new software to be installed?,2,0.6053870320320129,SYN-07_Software_Installation.txt,39,answerable
+DEV-08,How does an employee request new software to be installed?,3,0.5520904064178467,SYN-07_Software_Installation.txt,36,answerable
+DEV-09,How quickly must the security team acknowledge a critical incident?,1,0.6345351934432983,SYN-08_Incident_Response.txt,43,answerable
+DEV-09,How quickly must the security team acknowledge a critical incident?,2,0.5468987226486206,SYN-08_Incident_Response.txt,44,answerable
+DEV-09,How quickly must the security team acknowledge a critical incident?,3,0.4882984459400177,SYN-08_Incident_Response.txt,45,answerable
+DEV-10,What is the normal hotel accommodation limit for domestic travel?,1,0.6982927322387695,SYN-11_Travel_Accommodation.txt,61,answerable
+DEV-10,What is the normal hotel accommodation limit for domestic travel?,2,0.5600235462188721,SYN-11_Travel_Accommodation.txt,60,answerable
+DEV-10,What is the normal hotel accommodation limit for domestic travel?,3,0.37133628129959106,SYN-11_Travel_Accommodation.txt,58,answerable
+DEV-11,"An employee travels for work and incurs local travel expenses. What daily expense limit applies, and how soon must the claim be submitted?",1,0.6258161067962646,SYN-10_Expense_Reimbursement.txt,56,answerable
+DEV-11,"An employee travels for work and incurs local travel expenses. What daily expense limit applies, and how soon must the claim be submitted?",2,0.5431999564170837,SYN-10_Expense_Reimbursement.txt,54,answerable
+DEV-11,"An employee travels for work and incurs local travel expenses. What daily expense limit applies, and how soon must the claim be submitted?",3,0.46409517526626587,SYN-11_Travel_Accommodation.txt,62,answerable
+DEV-12,How many paid parental leave days does Apex Technologies provide?,1,0.5850540995597839,SYN-01_Leave_Policy.txt,0,unanswerable
+DEV-12,How many paid parental leave days does Apex Technologies provide?,2,0.48566895723342896,SYN-04_Attendance_Policy.txt,19,unanswerable
+DEV-12,How many paid parental leave days does Apex Technologies provide?,3,0.4668935537338257,SYN-01_Leave_Policy.txt,1,unanswerable

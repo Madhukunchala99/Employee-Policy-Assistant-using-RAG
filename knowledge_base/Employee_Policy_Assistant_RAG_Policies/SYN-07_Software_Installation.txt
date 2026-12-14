@@ -1,0 +1,40 @@
+SYN-07: SOFTWARE INSTALLATION POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Ensure company devices use authorized and secure software.
+Scope: All employees using company-owned computers and devices.
+
+SOFTWARE REQUESTS
+1. Employees must submit software installation requests through the IT service portal.
+2. Requests must include the software name.
+3. Requests must include the business purpose.
+4. Requests must specify the required installation duration.
+5. The reporting manager must approve the business requirement.
+6. IT must check software compatibility.
+7. IT must verify software licensing requirements.
+8. IT must conduct a security review where necessary.
+9. Standard installation requests must be reviewed within 2 working days.
+10. Employees must wait for approval before installation.
+
+INSTALLATION RULES
+11. Only company-approved software may be installed.
+12. Pirated software is strictly prohibited.
+13. Employees must not disable antivirus protection.
+14. Employees must not bypass software security controls.
+15. Administrative privileges must not be shared.
+16. Employees must not install software using unauthorized external downloads.
+17. Software licenses must be used according to their terms.
+18. IT must maintain an approved software inventory.
+19. Software updates must follow approved IT procedures.
+20. Unused or unauthorized applications may be removed by IT.
+
+EXCEPTIONS
+21. Emergency installation requires IT Manager approval.
+22. Emergency installations must be documented within one working day.
+23. Open-source software must undergo the required security and license review.
+24. Employees must report software vulnerabilities to IT.
+25. Software access must be removed when an employee changes roles or leaves the organization.
+
+Approval Authority: IT Department and IT Manager.

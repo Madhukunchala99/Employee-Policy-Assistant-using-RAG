@@ -1,0 +1,47 @@
+SYN-02: EMPLOYEE CODE OF CONDUCT POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Establish professional, ethical and responsible workplace behaviour.
+Scope: Employees, interns and contractors.
+
+PROFESSIONAL BEHAVIOUR
+1. Employees must communicate respectfully with colleagues and management.
+2. Discrimination based on personal characteristics is prohibited.
+3. Workplace harassment and bullying are prohibited.
+4. Employees must maintain professional behaviour during meetings and business events.
+5. Employees must respect colleagues' opinions and workplace responsibilities.
+6. Employees must follow reasonable instructions from authorized managers.
+7. Employees must not intentionally damage company property.
+8. Employees must use company resources responsibly.
+
+ETHICAL RESPONSIBILITIES
+9. Employees must disclose potential conflicts of interest to HR.
+10. Employees must not use company information for personal financial benefit.
+11. Employees must not accept gifts worth more than ₹5,000 from vendors without written approval.
+12. Employees must not offer unauthorized payments or benefits to influence business decisions.
+13. Employees must report suspected fraud or unethical activities.
+14. Employees must not falsify attendance, expenses or official records.
+15. Employees must maintain confidentiality of business discussions.
+
+WORKPLACE RESPONSIBILITIES
+16. Employees must follow workplace safety procedures.
+17. Smoking is permitted only in designated areas.
+18. Alcohol or illegal substance use during working hours is prohibited.
+19. Visitors must follow company registration and security procedures.
+20. Employees must wear official identification badges inside restricted office areas.
+21. Personal use of company devices must not interfere with business activities.
+22. Employees must not share another employee's login credentials.
+23. Company communication channels must not be used for harassment or offensive content.
+24. Employees must return company property when requested or when employment ends.
+25. Misconduct complaints must be submitted to HR.
+
+INVESTIGATION PROCEDURE
+26. HR must acknowledge formal complaints within 2 working days.
+27. Investigations should normally be completed within 15 working days.
+28. Employees involved in an investigation must cooperate with authorized investigators.
+29. Investigation details must be handled confidentially.
+30. Disciplinary actions must follow documented company procedures.
+
+Approval Authority: HR Manager.

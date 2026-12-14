@@ -1,0 +1,8 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "configuration": "Small LLM without RAG",
+    "question": "How many casual leave days are provided to employees?",
+    "reference_answer": "Employees receive 12 casual leave days.",
+    "model_response": "I'm sorry, but I don't have specific information on the number of casual leave days provided to employees in general. This can vary depending on the company's policies and local labor laws. For accurate and up-to-date information, it would be best to refer directly to your employer's HR guidelines or contact them for clarification.",
+    "observation": "The model acknowledged that it lacked company-specific policy information."
+}

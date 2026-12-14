@@ -1,0 +1,40 @@
+SYN-09: DATA PROTECTION POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Protect personal and business information against unauthorized access, disclosure and misuse.
+Scope: Employees handling customer, employee and company information.
+
+DATA COLLECTION
+1. Personal information must be collected only for approved business purposes.
+2. Employees must collect only the information necessary for assigned tasks.
+3. Sensitive information must receive additional protection.
+4. Data collection must follow applicable legal and regulatory requirements.
+5. Employees must not collect personal data without an approved business purpose.
+
+DATA ACCESS AND SHARING
+6. Access must be limited to authorized employees.
+7. Employees must not share personal information with unauthorized third parties.
+8. External data sharing requires appropriate authorization.
+9. Third-party service providers must follow approved security requirements.
+10. Sensitive information must be encrypted during approved transfers.
+11. Employees must not upload confidential information to unauthorized cloud services.
+12. Customer information must not be used for personal purposes.
+13. Printed personal information must be stored securely.
+14. Employees must verify recipients before sending sensitive information.
+15. Personal data access must be removed when no longer required.
+
+DATA RETENTION AND BREACHES
+16. Data must be retained according to approved retention schedules.
+17. Data must be securely deleted when no longer required, subject to applicable obligations.
+18. Suspected personal data breaches must be reported immediately.
+19. The Data Protection Officer must review reported data protection incidents.
+20. Affected records must be protected during an investigation.
+21. Employees must cooperate with authorized data protection reviews.
+22. Data subject requests must be forwarded to the Data Protection Officer.
+23. Personal information must not be disclosed without proper authorization.
+24. Exceptions require written approval from the Data Protection Officer.
+25. Data protection training must be completed annually.
+
+Approval Authority: Data Protection Officer.

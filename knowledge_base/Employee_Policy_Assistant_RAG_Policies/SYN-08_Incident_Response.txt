@@ -1,0 +1,40 @@
+SYN-08: INCIDENT RESPONSE POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Identify, report and respond to cybersecurity and technology incidents.
+Scope: All employees and company IT systems.
+
+INCIDENT IDENTIFICATION
+1. A cybersecurity incident includes unauthorized system access.
+2. Malware infections must be reported immediately.
+3. Suspicious emails must be reported to IT Security.
+4. Lost or stolen company devices must be reported immediately.
+5. Suspected data leakage must be treated as a security incident.
+6. Employees must not ignore unexpected security alerts.
+7. Employees must report suspicious system behaviour.
+
+INCIDENT REPORTING
+8. Incidents must be reported through the IT security portal or emergency contact.
+9. Reports must include the date and approximate time.
+10. Reports should describe the affected device or system.
+11. Employees should provide relevant screenshots or evidence when available.
+12. Critical incidents must be acknowledged within 30 minutes.
+13. The security team must classify reported incidents.
+14. Critical incidents must be investigated immediately.
+15. Employees must cooperate with authorized investigations.
+
+RESPONSE AND RECOVERY
+16. Affected systems may be isolated to prevent further damage.
+17. Compromised accounts may be temporarily disabled.
+18. IT must preserve relevant incident evidence.
+19. Security teams must identify the likely cause of an incident.
+20. Recovery activities must be approved by authorized IT personnel.
+21. Critical incidents must be escalated to the Information Security Manager.
+22. Incident findings must be documented.
+23. Lessons learned must be reviewed after major incidents.
+24. Employees must not delete or modify potential evidence.
+25. Employees must not independently investigate suspected security incidents.
+
+Approval Authority: Information Security Manager.

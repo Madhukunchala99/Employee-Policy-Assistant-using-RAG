@@ -1,0 +1,45 @@
+SYN-12: BUDGET MANAGEMENT AND INVOICE & PAYMENT POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Maintain financial control over departmental budgets, vendor invoices and payments.
+Scope: Department heads, procurement teams and Finance employees.
+
+BUDGET MANAGEMENT
+1. Each department must operate within its approved annual budget.
+2. Department heads must review budget utilization monthly.
+3. Spending must be supported by a valid business requirement.
+4. Spending beyond the approved budget requires Finance Head approval.
+5. Budget revision requests must include written justification.
+6. Department heads must monitor actual spending against planned budgets.
+7. Unused departmental budgets cannot automatically be transferred to another department.
+8. Budget reports must be submitted to Finance monthly.
+9. Finance must investigate significant budget differences.
+10. Unauthorized purchases may be rejected.
+
+INVOICE VERIFICATION
+11. Vendor invoices must include the vendor name.
+12. Each invoice must contain a unique invoice number.
+13. Invoice dates must be clearly recorded.
+14. Invoices must identify the goods or services provided.
+15. Finance must verify invoices against purchase orders.
+16. Delivery records must be checked before payment approval.
+17. Invoices must be reviewed within 5 working days of receipt.
+18. Duplicate invoices must be rejected and investigated.
+19. Incorrect invoices must be returned to the vendor for correction.
+20. Vendor bank details must be verified before payment.
+
+PAYMENT PROCESSING
+21. Standard vendor payments are processed within 30 calendar days after invoice approval, subject to contractual terms.
+22. Payments above ₹1,00,000 require Finance Head approval.
+23. Payments must be made only to verified vendor bank accounts.
+24. Urgent payments require written justification.
+25. Finance must maintain payment records.
+26. Payment discrepancies must be reported immediately.
+27. Changes to vendor bank details require independent verification.
+28. Employees must not approve payments to their own personal accounts.
+29. Payment status must be communicated to relevant departments.
+30. Finance must retain invoices and payment records according to the approved retention schedule.
+
+Approval Authority: Department Head and Finance Head.

@@ -1,0 +1,40 @@
+SYN-03: PERFORMANCE MANAGEMENT POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Evaluate employee performance and support continuous professional development.
+Scope: All permanent employees.
+
+PERFORMANCE EVALUATION
+1. Employees undergo two formal performance reviews annually.
+2. Performance reviews are conducted in June and December.
+3. Employees must have documented performance goals.
+4. Managers must communicate expectations at the beginning of each review cycle.
+5. Performance is evaluated using project delivery, work quality, teamwork and individual goals.
+6. Employees must participate in scheduled performance discussions.
+7. Managers must provide specific feedback supported by work-related examples.
+8. Performance scores must be recorded in the HR system.
+9. Employees may request clarification regarding their performance scores.
+10. HR must maintain performance review records.
+
+PERFORMANCE RATINGS
+11. A score of 90–100% represents Outstanding performance.
+12. A score of 75–89% represents Exceeds Expectations.
+13. A score of 60–74% represents Meets Expectations.
+14. A score below 60% represents Needs Improvement.
+15. Performance ratings must be supported by documented evidence.
+
+PERFORMANCE IMPROVEMENT
+16. Employees scoring below 60% must receive a documented Performance Improvement Plan (PIP).
+17. The standard PIP duration is 60 calendar days.
+18. Managers must review employee progress every 15 days during the PIP.
+19. HR must monitor the PIP process.
+20. Employees must receive written feedback at the end of the PIP.
+21. Successful completion of a PIP must be documented.
+22. Unsuccessful completion may lead to further action under company procedures.
+23. Employees may request additional training to improve performance.
+24. Training recommendations must be approved by the department manager.
+25. Employees on extended approved leave may have their review postponed.
+
+Approval Authority: Department Manager and HR.

@@ -1,0 +1,40 @@
+SYN-10: EXPENSE REIMBURSEMENT POLICY
+Organization: Apex Technologies Pvt. Ltd. (Fictional)
+Version: 2.0 | Effective: 01 January 2026 | Last updated: 14 December 2026
+Classification: Synthetic – For Educational Use Only
+
+Purpose: Define procedures for reimbursing legitimate business expenses.
+Scope: Employees incurring approved business expenses.
+
+EXPENSE ELIGIBILITY
+1. Expenses must be related to approved business activities.
+2. Employees must obtain manager approval before major business purchases.
+3. Original receipts or valid digital invoices must be submitted.
+4. Personal expenses are not reimbursable.
+5. Alcohol and entertainment expenses require specific written approval.
+6. Employees must not claim the same expense more than once.
+7. Expenses must be submitted under the correct category.
+8. Supporting documents must clearly show the amount and date.
+9. Business expenses must follow approved budget limits.
+10. Unapproved purchases may be rejected.
+
+SUBMISSION AND VERIFICATION
+11. Expense claims must be submitted within 15 calendar days of the expense.
+12. Claims must be submitted through the official finance portal.
+13. Employees must include a business justification.
+14. Reporting managers must verify the business purpose.
+15. Finance must verify receipts and supporting documents.
+16. Approved claims are normally processed within 10 working days.
+17. Rejected claims must include a reason.
+18. Employees may correct and resubmit rejected claims.
+19. Missing receipts require a written explanation.
+20. Missing-receipt claims require Finance Manager approval.
+
+ADDITIONAL CONDITIONS
+21. Local business travel expenses up to ₹1,500 per day may be claimed with supporting receipts.
+22. Expenses above the approved limit require department head approval.
+23. Foreign currency expenses must include conversion details.
+24. Employees must report reimbursement discrepancies to Finance.
+25. Fraudulent expense claims may result in disciplinary action.
+
+Approval Authority: Reporting Manager and Finance Department.
